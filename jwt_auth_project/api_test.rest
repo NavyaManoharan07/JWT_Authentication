@@ -1,0 +1,11 @@
+### Get New Token (Login)
+POST http://127.0.0.1:8000/api/token/
+Content-Type: application/json
+
+{
+    "username": "navi",
+    "password": "12345"
+}
+### Get Listing (JWT Protected)
+GET http://127.0.0.1:8000/api/listings/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzYyNTExODg4LCJpYXQiOjE3NjI1MTAwODgsImp0aSI6IjBjZTQ4NDk4YjE2NDQ4YTg4NTliZjE3MGViNjhkYjIzIiwidXNlcl9pZCI6IjEifQ.NwmgXA3tvLrvFZNpQcm_qpbclf8ins0ZOqT1v6lRW9Y

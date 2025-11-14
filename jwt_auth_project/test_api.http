@@ -1,0 +1,8 @@
+### Get JWT Token (Login)
+POST http://127.0.0.1:8000/api/token/
+Content-Type: application/json
+
+{
+    "username": "navi",
+    "password": "12345"
+}

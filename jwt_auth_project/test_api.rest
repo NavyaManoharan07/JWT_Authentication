@@ -1,0 +1,21 @@
+### Register a new user
+POST http://127.0.0.1:8000/api/accounts/register/
+Content-Type: application/json
+
+{
+    "username": "navi",
+    "password": "12345"
+}
+
+### Get JWT Token (Login)
+POST http://127.0.0.1:8000/api/token/
+Content-Type: application/json
+
+{
+    "username": "navi",
+    "password": "12345"
+}
+
+### Get all listings (Requires Token)
+GET http://127.0.0.1:8000/api/listings/
+Authorization: Bearer <your_access_token_here>
